@@ -7,6 +7,9 @@ local jungle_day = {{name = "ambient_sounds_jungle_main", gain = 0.3}}
 local jungle_night = {{name = "ambient_sounds_jungle_main_night", gain = 0.3}}
 
 utils.register_family_day_night("bamboo", {"bamboo"}, prairie, quiet_night)
+utils.register_family_day_night("magical_forest", {"magical_forest"}, {
+    {name = "ambient_sounds_leaves_wind", gain = 0.05},
+}, quiet_night)
 utils.register_family_day_night("grassytwo", {"grassytwo"}, prairie, quiet_night)
 utils.register_family_day_night("prairie", {"prairie"}, prairie, quiet_night)
 utils.register_family_day_night("tawny_woods", {"tawny_woods"}, {

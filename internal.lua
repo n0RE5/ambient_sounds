@@ -348,7 +348,7 @@ function ambient_sounds.play_random_sound(player_name, environment_name, pos)
                 return
             else
                 -- Reduce timer so sounds eventually play
-                local cooldown = interval * 0.3  -- 30% of actual interval
+                local cooldown = interval * 0.5  -- 50% of actual interval
                 timers[sound_key] = {
                     last_played = current_time - interval + cooldown,
                     next_interval = interval,
@@ -408,7 +408,7 @@ function ambient_sounds.update_player_sounds(player_name)
 
     -- Find matching environment
     local matching_env = get_matching_environment(check_def)
-    
+
     local sounds_to_play = {}
     local current_environment_name = nil
 

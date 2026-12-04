@@ -357,13 +357,13 @@ ambient_sounds.register_random_sound({
     chance = 0.35,
 })
 
-ambient_sounds.register_random_sound({
-    name = "ambient_sounds_deep_cave",
-    environments = {"cave"},
-    sounds = {
-        {name = "ambient_sounds_gm_synth", gain = 0.05},
-    },
-    min_interval = 180,
-    max_interval = 240,
-    chance = 0.1,
-})
+-- ambient_sounds.register_random_sound({
+--     name = "ambient_sounds_deep_cave",
+--     environments = {"cave"},
+--     sounds = {
+--         {name = "ambient_sounds_gm_synth", gain = 0.05},
+--     },
+--     min_interval = 180,
+--     max_interval = 240,
+--     chance = 0.1,
+-- })

@@ -352,9 +352,9 @@ ambient_sounds.register_random_sound({
         {name = "ambient_sounds_cave_droplet_1", gain = 0.5},
         {name = "ambient_sounds_cave_droplet_2", gain = 0.8},
     },
-    min_interval = 40,
-    max_interval = 80,
-    chance = 0.4,
+    min_interval = 60,
+    max_interval = 120,
+    chance = 0.35,
 })
 
 ambient_sounds.register_random_sound({

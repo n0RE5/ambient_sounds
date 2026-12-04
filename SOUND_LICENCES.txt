@@ -14,6 +14,8 @@ Sound licenses
 --ambient_sounds_robin, robin2.wav by reinsamba -- https://freesound.org/s/32479/ by TenPlus1 -- License: Attribution 4.0
 --ambient_sounds_snowy_biomes_main_1 Winter, Windy (Looped) by TheDweebMan -- https://freesound.org/s/333900/ -- License: Attribution 4.0
 --ambient_sounds_seagull, https://content.luanti.org/packages/TenPlus1/ambience/ by TenPlus1 -- License: CC-BY-SA 3.0
+--ambient_sounds_gm_synth, Movie chord (G# minor) by NotMeat2020 -- https://freesound.org/s/882816/ -- License: Attribution 4.0
+--ambient_sounds_birds_1, Common Chaffinch 909AM 200503_0169.wav by klankbeeld -- https://freesound.org/s/626407/ -- License: Attribution 4.0
 
 ====================
 Files licenced with CC0
@@ -22,9 +24,13 @@ https://creativecommons.org/publicdomain/zero/1.0/
 ====================
 
 --ambient_sounds_beach_1
+--ambient_sounds_birds_2, https://freesound.org/s/854986/ 
+--ambient_sounds_birds_3, https://freesound.org/s/727988/
 --ambient_sounds_cave_1
 --ambient_sounds_cave_2
 --ambient_sounds_cave_3
+--ambient_sounds_cave_droplet_1, https://freesound.org/people/Selulance/sounds/395258/
+--ambient_sounds_cave_droplet_2, https://freesound.org/people/Selulance/sounds/395259/
 --ambient_sounds_cave_large_2
 --ambient_sounds_cicadas_desert_1
 --ambient_sounds_crow_1
@@ -32,6 +38,7 @@ https://creativecommons.org/publicdomain/zero/1.0/
 --ambient_sounds_crow_3
 --ambient_sounds_crow_4
 --ambient_sounds_frogs, https://freesound.org/s/424356/
+--ambient_sounds_glimmer, https://freesound.org/s/521873/
 --ambient_sounds_eagle_owl
 --ambient_sounds_ethereal_crystal_3, https://freesound.org/people/Kostrava/sounds/333988/
 --ambient_sounds_ethereal_fiery_main, https://freesound.org/people/propmade/sounds/733549/
@@ -45,7 +52,10 @@ https://creativecommons.org/publicdomain/zero/1.0/
 --ambient_sounds_owl_1
 --ambient_sounds_owl_2
 --ambient_sounds_owl_3
+--ambient_sounds_owl_4, https://freesound.org/s/415153/ 
 --ambient_sounds_peacock_2, https://zvuki-tut.ru/pavlin.htm
 --ambient_sounds_savanna_main_night
 --ambient_sounds_wolf_1
 --ambient_sounds_seagull_2
+--ambient_sounds_wind_chimes, https://freesound.org/s/437337/
+--ambient_sounds_crystal_lamp,  https://freesound.org/s/84526/ 

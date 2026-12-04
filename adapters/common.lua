@@ -175,6 +175,7 @@ ambient_sounds.register_random_sound({
         {name = "ambient_sounds_owl_1", gain = 1},
         {name = "ambient_sounds_owl_2", gain = 1},
         {name = "ambient_sounds_owl_3", gain = 1},
+        {name = "ambient_sounds_owl_4", gain = 1},
     },
     min_interval = 30,
     max_interval = 90,
@@ -225,6 +226,23 @@ ambient_sounds.register_random_sound({
     max_interval = 100,
     chance = 0.5,
     distance = 20,
+})
+
+ambient_sounds.register_random_sound({
+    name = "ambient_sounds_forest_birds_2",
+    environments = {
+        "deciduous_forest_day", "plains_day", "bamboo_day", "grove_day",
+        "grassytwo_day", "prairie_day",
+    },
+    sounds = {
+        {name = "ambient_sounds_birds_1", gain = 0.8},
+        {name = "ambient_sounds_birds_2", gain = 0.8},
+        {name = "ambient_sounds_birds_3", gain = 0.9},
+    },
+    min_interval = 60,
+    max_interval = 100,
+    chance = 0.4,
+    distance = 40,
 })
 
 ambient_sounds.register_random_sound({
@@ -311,4 +329,41 @@ ambient_sounds.register_random_sound({
     max_interval = 100,
     chance = 0.4,
     distance = 60,
+})
+
+ambient_sounds.register_random_sound({
+    name = "ambient_sounds_magic_chimes",
+    environments = {"frost_day", "frost_night", "magical_forest_day", "magical_forest_night"},
+    sounds = {
+        {name = "ambient_sounds_wind_chimes", gain = 0.07},
+        {name = "ambient_sounds_crystal_lamp", gain = 1.4},
+        {name = "ambient_sounds_glimmer", gain = 2.6},
+    },
+    min_interval = 60,
+    max_interval = 100,
+    chance = 0.4,
+    distance = 25,
+})
+
+ambient_sounds.register_random_sound({
+    name = "ambient_sounds_cave_echo",
+    environments = {"cave"},
+    sounds = {
+        {name = "ambient_sounds_cave_droplet_1", gain = 0.5},
+        {name = "ambient_sounds_cave_droplet_2", gain = 0.8},
+    },
+    min_interval = 40,
+    max_interval = 80,
+    chance = 0.4,
+})
+
+ambient_sounds.register_random_sound({
+    name = "ambient_sounds_deep_cave",
+    environments = {"cave"},
+    sounds = {
+        {name = "ambient_sounds_gm_synth", gain = 0.05},
+    },
+    min_interval = 180,
+    max_interval = 240,
+    chance = 0.1,
 })
